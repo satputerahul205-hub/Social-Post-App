@@ -13,7 +13,7 @@ function PostCard({ post }) {
       const token = localStorage.getItem('token');
 
       await axios.post(
-        `http://localhost:5000/api/posts/like/${post._id}`,
+        `https://social-post-app-97xm.onrender.com/api/posts/like/${post._id}`,
         {},
         {
           headers: { Authorization: token }
@@ -34,7 +34,7 @@ function PostCard({ post }) {
       const token = localStorage.getItem('token');
 
       await axios.post(
-        `http://localhost:5000/api/posts/comment/${post._id}`,
+        `https://social-post-app-97xm.onrender.com/api/posts/comment/${post._id}`,
         { text: comment },
         {
           headers: { Authorization: token }

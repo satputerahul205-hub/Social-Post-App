@@ -33,7 +33,7 @@ function CreatePost() {
 
       // Save post in MongoDB
       const response = await axios.post(
-        'http://localhost:5000/api/posts/create',
+        'https://social-post-app-97xm.onrender.com/api/posts/create',
         {
           content,
           image: imageUrl
