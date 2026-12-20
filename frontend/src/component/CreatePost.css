@@ -1,0 +1,36 @@
+
+.create-post {
+  width: 90%;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.create-post h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.create-post textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+ 
+}
+
+.create-post input {
+  margin: 15px 0;
+}
+
+.create-post button {
+  background-color: #2563eb;
+  color: white;
+  padding: 9px 18px;
+  border-radius: 5px;
+  
+}
+

@@ -1,0 +1,26 @@
+
+.feed-container {
+  min-height: 100vh;
+  background-color: #f5f7fb;
+  padding: 10px 10px;
+}
+
+.feed-container h2 {
+  text-align: center;
+  color: #1f2937;
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.feed-subtitle {
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.no-posts {
+  text-align: center;
+  color: #777;
+  margin-top: 30px;
+}
